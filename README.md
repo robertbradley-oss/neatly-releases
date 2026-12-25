@@ -8,9 +8,11 @@ Neatly is a local Windows folder organizer. Preview individual moves, choose wha
 
 ## Download
 
-**[Download Neatly 0.1.7 for Windows x64](https://github.com/robertbradley-oss/neatly-releases/releases/download/v0.1.7/Neatly-Setup-0.1.7-x64.exe)**
+**[Download Neatly 0.1.8 for Windows x64](https://github.com/robertbradley-oss/neatly-releases/releases/download/v0.1.8/Neatly-Setup-0.1.8-x64.exe)**
 
-[Release notes and checksum](https://github.com/robertbradley-oss/neatly-releases/releases/tag/v0.1.7) · [Latest release](https://github.com/robertbradley-oss/neatly-releases/releases/latest)
+[Release notes and checksum](https://github.com/robertbradley-oss/neatly-releases/releases/tag/v0.1.8) · [Latest release](https://github.com/robertbradley-oss/neatly-releases/releases/latest)
+
+With a search or filter active, **Ctrl+A** in the file list checks only the matching files. Files already checked elsewhere stay checked. In a text field, **Ctrl+A** still selects text.
 
 In **Duplicates**, compare files with identical contents before moving them. Choose **Select only this copy** to leave the others in place. Check the Move summary for selected files outside your current filter.
 
